@@ -1,0 +1,11 @@
+faker
+fastapi
+joblib
+pandas
+pydantic
+docling
+python-multipart
+scikit-learn
+uvicorn
+tqdm
+colorama
